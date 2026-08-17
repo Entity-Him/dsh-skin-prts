@@ -1,0 +1,6 @@
+# PRTS terminal skin bundle patch: inserts its public dsh.client entry into the web plugin roster.
+# Install with `dsh plugin --profile web add <path>`; to switch skins, disable the other
+# skin's loader row (e.g. `- id: ui-skin-maid-atelier` + `disabled: true` in the profile patch).
+- insert:
+    - id: ui-skin-prts
+      name: dsh-skin-prts

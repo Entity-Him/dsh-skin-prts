@@ -1,0 +1,24 @@
+{
+  "id": "prts",
+  "name": "PRTS 终端",
+  "nameEn": "PRTS Terminal",
+  "author": "小鲸 (DeepSeek Harness maid)",
+  "tagline": "明日方舟 PRTS 深色工业终端 / 航空控制台皮肤",
+  "description": "一套还原明日方舟 PRTS 终端界面风格的 DeepSeek Harness WebUI 皮肤。深色工业终端基调：直角矩形面板、硬朗右下偏移阴影、半透明深灰底无磨砂模糊；青强调色只在激活/可进入/高优先级出现；签名元素包括嵌套菱形身份标、输入区上缘扫描线、侧栏激活项暗红棕底板 + 青左竖线 + 右上斜切。暗色=夜间主黑青强调；亮色=迷城象牙白变体。纯 CSS 皮肤，无外部图片依赖。",
+  "tags": [
+    "arknights",
+    "prts",
+    "terminal",
+    "industrial",
+    "cyan",
+    "dark"
+  ],
+  "accent": "#11AFCF",
+  "bodyAttr": "data-dsh-prts",
+  "package": "dsh-skin-prts",
+  "wiring": {
+    "id": "ui-skin-prts",
+    "bundleWired": false
+  },
+  "order": 7
+}
